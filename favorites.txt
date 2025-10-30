@@ -1,3 +1,3 @@
-pasta
-beef
-chicken
+A
+B
+C
